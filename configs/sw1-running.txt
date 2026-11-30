@@ -1,5 +1,6 @@
 
 !
+! No configuration change since last restart
 !
 version 12.2
 no service pad
