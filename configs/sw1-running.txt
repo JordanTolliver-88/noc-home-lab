@@ -1,7 +1,5 @@
 
 !
-! No configuration change since last restart
-!
 version 12.2
 no service pad
 service timestamps debug datetime msec localtime show-timezone
